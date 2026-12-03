@@ -41,7 +41,7 @@ jobs:
         with:
           ref: main
           path: output
-          token: ${{ secrets.GITHUB_TOKEN }}
+          token: ${{ secrets.PUBLISH_TOKEN }}
 
       - name: Publish
         run: |
