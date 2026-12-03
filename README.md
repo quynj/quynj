@@ -34,6 +34,7 @@ The GIF is written to `dist/profile.gif`. Public profiles can be fetched without
 ## Publish with GitHub Actions
 
 Edit `config/profile.json` on the `source` branch and push your changes. The workflow generates the GIF and publishes the README and GIF to `main`.
+The profile README on `main` contains only the generated GIF; project documentation remains on `source`.
 
 For automated publishing, enable Actions in the repository settings and add a repository Actions secret named `PUBLISH_TOKEN`. Use a fine-grained token restricted to this repository with **Contents: Read and write** and **Workflows: Read and write** permissions.
 

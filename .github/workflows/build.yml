@@ -46,7 +46,7 @@ jobs:
       - name: Publish
         run: |
           cp source/dist/profile.gif output/profile.gif
-          cp source/README.md output/README.md
+          printf '%s\n' '![quynj profile](./profile.gif)' > output/README.md
           mkdir -p output/.github/workflows
           cp source/.github/workflows/build.yml output/.github/workflows/build-profile.yml
 

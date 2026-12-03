@@ -34,6 +34,7 @@ python3 src/generator.py
 ## 使用 GitHub Actions 发布
 
 在 `source` 分支编辑 `config/profile.json` 并推送更改。工作流会生成 GIF，并将 README 和 GIF 发布到 `main` 分支。
+`main` 分支的个人主页 README 只展示生成的 GIF；项目说明保留在 `source` 分支。
 
 要自动发布，请在仓库设置中启用 Actions，并添加名为 `PUBLISH_TOKEN` 的仓库 Actions Secret。使用仅授权此仓库的 Fine-grained token，并授予 **Contents: Read and write** 与 **Workflows: Read and write** 权限。
 
